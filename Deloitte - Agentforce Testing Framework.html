@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<!-- saved from url=(0088)file:///Users/abhipsanayak/Downloads/Deloitte%20-%20Agetforce%20Testing%20Framework.html -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ATF — Why Buy</title>
+<link rel="preconnect" href="https://fonts.googleapis.com/">
+<link href="./Deloitte - Agentforce Testing Framework_files/css2" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    background: #070C18;
+    color: #F0F4FF;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 14px;
+    line-height: 1.6;
+    min-height: 100vh;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+  h1,h2,h3,h4 { font-family: 'Open Sans', sans-serif; }
+
+  .page {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 48px 48px 56px;
+    position: relative;
+  }
+
+  /* BG ACCENTS */
+  .bg-glow {
+    position: fixed; inset: 0; z-index: -1; pointer-events: none;
+    background:
+      radial-gradient(ellipse 60% 40% at 20% 20%, rgba(59,130,246,0.07) 0%, transparent 70%),
+      radial-gradient(ellipse 50% 40% at 85% 80%, rgba(20,184,166,0.05) 0%, transparent 60%);
+  }
+
+  /* ── HEADER ── */
+  .header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    margin-bottom: 36px;
+    padding-bottom: 24px;
+    border-bottom: 0.5px solid rgba(255,255,255,0.08);
+  }
+  .logo-block {}
+  .logo-tag {
+    font-size: 10px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase;
+    color: #2DD4BF; margin-bottom: 6px;
+  }
+  .logo-title {
+    font-size: 26px; font-weight: 800; letter-spacing: -.02em; line-height: 1;
+    background: linear-gradient(120deg, #fff 0%, #93C5FD 55%, #5EEAD4 100%);
+    -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text;
+  }
+  .logo-sub {
+    font-size: 12px; color: #7B8DB0; margin-top: 5px; font-weight: 300;
+  }
+  .header-right {
+    display: flex; flex-direction: column; align-items: flex-end; gap: 6px;
+  }
+  .header-badge {
+    font-size: 10px; font-weight: 600; padding: 4px 12px; border-radius: 20px;
+    background: rgba(59,130,246,0.12); color: #93C5FD;
+    border: 0.5px solid rgba(59,130,246,0.3); letter-spacing: .05em;
+  }
+  .header-stat-row { display: flex; gap: 20px; margin-top: 4px; }
+  .hstat { text-align: right; }
+  .hstat-val { font-family: 'Open Sans', sans-serif; font-size: 18px; font-weight: 800; line-height: 1; color: #60A5FA; }
+  .hstat-lbl { font-size: 10px; color: #7B8DB0; margin-top: 2px; }
+
+  /* ── HOOK ── */
+  .hook {
+    background: linear-gradient(135deg, rgba(59,130,246,0.08) 0%, rgba(20,184,166,0.05) 100%);
+    border: 0.5px solid rgba(59,130,246,0.2);
+    border-left: 3px solid #3B82F6;
+    border-radius: 10px;
+    padding: 18px 22px;
+    margin-bottom: 28px;
+  }
+  .hook p {
+    font-size: 15px; font-weight: 500; color: #D1D9F0; line-height: 1.7;
+    font-family: 'Open Sans', sans-serif;
+  }
+  .hook p span { color: #60A5FA; font-weight: 700; }
+
+  /* ── SECTION LABEL ── */
+  .sec-label {
+    font-size: 9px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase;
+    margin-bottom: 12px; display: flex; align-items: center; gap: 7px;
+  }
+  .sec-label::before { content: ''; width: 16px; height: 1.5px; flex-shrink: 0; }
+  .sec-label.blue  { color: #60A5FA; }
+  .sec-label.blue::before  { background: #60A5FA; }
+  .sec-label.teal  { color: #2DD4BF; }
+  .sec-label.teal::before  { background: #2DD4BF; }
+  .sec-label.coral { color: #F87171; }
+  .sec-label.coral::before { background: #F87171; }
+  .sec-label.amber { color: #FBBF24; }
+  .sec-label.amber::before { background: #FBBF24; }
+  .sec-label.purple{ color: #C4B5FD; }
+  .sec-label.purple::before{ background: #C4B5FD; }
+
+  /* ── PROBLEM STRIP ── */
+  .problem-strip {
+    display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px;
+    margin-bottom: 28px;
+  }
+  .prob-card {
+    background: rgba(248,113,113,0.05);
+    border: 0.5px solid rgba(248,113,113,0.2);
+    border-radius: 8px; padding: 12px;
+  }
+  .prob-icon { font-size: 16px; margin-bottom: 6px; }
+  .prob-title { font-size: 11px; font-weight: 700; color: #FCA5A5; margin-bottom: 3px; line-height: 1.3; }
+  .prob-desc { font-size: 11px; color: #7B8DB0; line-height: 1.5; }
+
+  /* ── REASONS GRID ── */
+  .reasons { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 12px; margin-bottom: 28px; }
+  .reason {
+    border-radius: 10px; padding: 16px;
+    border: 0.5px solid rgba(255,255,255,0.07);
+    position: relative; overflow: hidden;
+  }
+  .reason::before {
+    content: attr(data-num);
+    position: absolute; right: 10px; top: 6px;
+    font-family: 'Open Sans', sans-serif; font-size: 40px; font-weight: 800;
+    opacity: .05; line-height: 1; color: #fff;
+    pointer-events: none;
+  }
+  .reason.r1 { background: rgba(59,130,246,0.06);  border-color: rgba(59,130,246,0.2); }
+  .reason.r2 { background: rgba(20,184,166,0.05);  border-color: rgba(20,184,166,0.2); }
+  .reason.r3 { background: rgba(167,139,250,0.05); border-color: rgba(167,139,250,0.2); }
+  .reason.r4 { background: rgba(251,191,36,0.04);  border-color: rgba(251,191,36,0.2); }
+  .reason.r5 { background: rgba(248,113,113,0.04); border-color: rgba(248,113,113,0.2); }
+  .reason.r6 { background: rgba(20,184,166,0.05);  border-color: rgba(20,184,166,0.2); }
+  .reason-icon { font-size: 20px; margin-bottom: 8px; }
+  .reason-title { font-size: 13px; font-weight: 700; margin-bottom: 5px; line-height: 1.3; font-family: 'Open Sans', sans-serif; }
+  .reason.r1 .reason-title { color: #93C5FD; }
+  .reason.r2 .reason-title { color: #5EEAD4; }
+  .reason.r3 .reason-title { color: #C4B5FD; }
+  .reason.r4 .reason-title { color: #FDE68A; }
+  .reason.r5 .reason-title { color: #FCA5A5; }
+  .reason.r6 .reason-title { color: #5EEAD4; }
+  .reason-body { font-size: 11px; color: #7B8DB0; line-height: 1.6; }
+  .reason-body strong { color: #D1D9F0; font-weight: 500; }
+
+  /* ── VS TABLE ── */
+  .vs-table { width: 100%; border-collapse: collapse; margin-bottom: 28px; }
+  .vs-table th {
+    font-size: 10px; font-weight: 700; text-transform: uppercase; letter-spacing: .09em;
+    padding: 9px 12px; text-align: center;
+  }
+  .vs-table th:first-child { text-align: left; color: #7B8DB0; }
+  .vs-table th.atf { color: #60A5FA; background: rgba(59,130,246,0.08); border-radius: 6px 6px 0 0; }
+  .vs-table th.alt { color: #7B8DB0; }
+  .vs-table td {
+    padding: 8px 12px; font-size: 11px;
+    border-bottom: 0.5px solid rgba(255,255,255,0.05);
+    vertical-align: middle;
+  }
+  .vs-table td:first-child { color: #7B8DB0; font-weight: 500; font-size: 11px; }
+  .vs-table td.atf { background: rgba(59,130,246,0.04); text-align: center; }
+  .vs-table td.alt { text-align: center; }
+  .win  { color: #5EEAD4; font-weight: 600; }
+  .lose { color: #F87171; }
+  .tie  { color: #FBBF24; }
+
+  /* ── BOTTOM ROW ── */
+  .bottom-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-bottom: 28px; }
+
+  /* ECONOMICS */
+  .econ { border: 0.5px solid rgba(251,191,36,0.2); border-radius: 10px; overflow: hidden; }
+  .econ-hdr { background: rgba(251,191,36,0.07); padding: 10px 16px; }
+  .econ-body { padding: 12px 16px; }
+  .econ-line {
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 7px 0; border-bottom: 0.5px solid rgba(255,255,255,0.05);
+    font-size: 11px;
+  }
+  .econ-line:last-child { border-bottom: none; }
+  .econ-period { color: #7B8DB0; }
+  .econ-atf { color: #60A5FA; font-weight: 700; font-size: 12px; }
+  .econ-tz   { color: #F87171; font-size: 11px; }
+
+  /* ROADMAP */
+  .roadmap { border: 0.5px solid rgba(167,139,250,0.2); border-radius: 10px; overflow: hidden; }
+  .roadmap-hdr { background: rgba(167,139,250,0.07); padding: 10px 16px; }
+  .roadmap-body { padding: 12px 16px; display: flex; flex-direction: column; gap: 10px; }
+  .phase-row { display: flex; gap: 10px; align-items: flex-start; }
+  .phase-dot-wrap { display: flex; flex-direction: column; align-items: center; gap: 0; }
+  .phase-orb { width: 10px; height: 10px; border-radius: 50%; flex-shrink: 0; margin-top: 2px; }
+  .phase-line { width: 1px; flex: 1; background: rgba(255,255,255,0.08); margin: 4px 0; min-height: 14px; }
+  .phase-info {}
+  .phase-name { font-size: 11px; font-weight: 700; color: #F0F4FF; margin-bottom: 2px; font-family: 'Open Sans', sans-serif; }
+  .phase-items { font-size: 10px; color: #7B8DB0; line-height: 1.5; }
+  .phase-time { font-size: 10px; font-weight: 600; padding: 2px 8px; border-radius: 10px; display: inline-block; margin-top: 3px; }
+
+  /* ── BOTTOM BAR / CTA ── */
+  .cta-bar {
+    background: linear-gradient(135deg, rgba(59,130,246,0.1) 0%, rgba(20,184,166,0.07) 100%);
+    border: 0.5px solid rgba(59,130,246,0.25);
+    border-radius: 12px; padding: 20px 24px;
+    display: flex; align-items: center; justify-content: space-between; gap: 20px;
+  }
+  .cta-left {}
+  .cta-headline { font-family: 'Open Sans', sans-serif; font-size: 16px; font-weight: 800; letter-spacing: -.01em; margin-bottom: 5px; }
+  .cta-headline span { color: #60A5FA; }
+  .cta-sub { font-size: 11px; color: #7B8DB0; line-height: 1.6; max-width: 440px; }
+  .cta-pills { display: flex; gap: 8px; flex-wrap: wrap; }
+  .cta-pill {
+    font-size: 11px; font-weight: 600; padding: 6px 14px; border-radius: 6px;
+    border: 0.5px solid rgba(255,255,255,0.12); background: rgba(255,255,255,0.05);
+    color: #D1D9F0; display: flex; align-items: center; gap: 6px;
+  }
+  .cta-pill-dot { width: 6px; height: 6px; border-radius: 50%; }
+
+  /* ── STACK ROW ── */
+  .stack-row {
+    display: flex; flex-wrap: wrap; gap: 6px; margin-top: 18px;
+    padding-top: 16px; border-top: 0.5px solid rgba(255,255,255,0.06);
+    align-items: center;
+  }
+  .stack-label { font-size: 9px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: #7B8DB0; margin-right: 4px; }
+  .stack-tag {
+    font-size: 10px; padding: 3px 9px; border-radius: 20px;
+    background: rgba(255,255,255,0.04); color: #7B8DB0;
+    border: 0.5px solid rgba(255,255,255,0.08);
+  }
+
+  /* PRINT */
+  @media print {
+    body { background: #fff; color: #000; }
+    .bg-glow { display: none; }
+    .page { padding: 20px; }
+  }
+</style>
+</head>
+<body>
+<div class="bg-glow"></div>
+
+<div class="page">
+
+  <!-- ── HEADER ── -->
+  <div class="header">
+    <div class="logo-block">
+      <div class="logo-tag">Salesforce-native · Agentforce QA</div>
+      <div class="logo-title">Agentforce Testing Framework by Deloitte</div>
+      <div class="logo-sub">The only purpose-built, Salesforce-native testing tool for Agentforce conversations.</div>
+    </div>
+    <div class="header-right">
+      <div class="header-badge">Confidential</div>
+      <div class="header-stat-row">
+        <div class="hstat"><div class="hstat-val">$0</div><div class="hstat-lbl">Recurring cost</div></div>
+        <div class="hstat"><div class="hstat-val" style="color:#2DD4BF;">N-turn</div><div class="hstat-lbl">Conversation depth</div></div>
+        
+      </div>
+    </div>
+  </div>
+
+  <!-- ── HOOK ── -->
+  <div class="hook">
+    <p>Every Agentforce deployment is a conversation — but <span>no available tool tests conversations the way they actually happen.</span> The OOTB Testing Center tests single messages in isolation. Third-party SaaS platforms send your data outside Salesforce. Our Agentforce Testing Framework fixes both — a Salesforce-native framework that tests real multi-turn dialogues, inside your org, at zero recurring cost.</p>
+  </div>
+
+  <!-- ── PROBLEM ── -->
+  <div class="sec-label coral">What every other tool gets wrong</div>
+  <div class="problem-strip">
+    <div class="prob-card">
+      <div class="prob-icon">💬</div>
+      <div class="prob-title">No multi-turn support</div>
+      <div class="prob-desc">Every tool tests one message at a time. Real conversations have memory, context, and state across turns.</div>
+    </div>
+    <div class="prob-card">
+      <div class="prob-icon">🚫</div>
+      <div class="prob-title">No behavioural assertions</div>
+      <div class="prob-desc">OOTB only checks text. No way to verify whether the right topic, action, or slot was activated.</div>
+    </div>
+    <div class="prob-card">
+      <div class="prob-icon">☁️</div>
+      <div class="prob-title">Data leaves your org</div>
+      <div class="prob-desc">SaaS tools like TestZeus route test data through external servers — violating Salesforce data governance.</div>
+    </div>
+    <div class="prob-card">
+      <div class="prob-icon">💸</div>
+      <div class="prob-title">Costs spiral at scale</div>
+      <div class="prob-desc">TestZeus charges $700–$1,400/mo plus $0.50 per extra run. CI/CD frequency makes this expensive fast.</div>
+    </div>
+  </div>
+
+  <!-- ── 6 REASONS ── -->
+  <div class="sec-label blue">6 reasons to choose our Agentforce Testing Framework</div>
+  <div class="reasons">
+
+    <div class="reason r1" data-num="1">
+      <div class="reason-icon">🗣️</div>
+      <div class="reason-title">True multi-turn conversation testing</div>
+      <div class="reason-body">ATF maintains a <strong>live session token</strong> across every turn, injecting the full conversation history on each call. The agent sees exactly what a real user's session provides — enabling tests that verify <strong>context retention, slot memory, and multi-step reasoning</strong> across N turns. No other tool on the market does this natively inside Salesforce.</div>
+    </div>
+
+    <div class="reason r2" data-num="2">
+      <div class="reason-icon">🎯</div>
+      <div class="reason-title">8-type assertion engine — precise &amp; auditable</div>
+      <div class="reason-body">From basic text checks to <strong>TOPIC_ROUTED, ACTION_INVOKED, and SLOT_FILLED</strong> — ATF validates agent behaviour at the structural level, not just the wording. Every pass/fail is deterministic and stored in Salesforce for audit. <strong>LLM_SEMANTIC</strong> scoring handles open-ended generative responses where exact match is too brittle.</div>
+    </div>
+
+    <div class="reason r3" data-num="3">
+      <div class="reason-icon">🔒</div>
+      <div class="reason-title">Data never leaves your Salesforce org</div>
+      <div class="reason-body">ATF is deployed as an <strong>Unlocked Package inside your org</strong>. Every test run, session token, conversation turn, and result is stored in Salesforce custom objects — <strong>Platform Encryption, FLS, and Sharing Rules enforced natively</strong>. No external vendor, no data residency risk, no compliance question to answer.</div>
+    </div>
+
+    <div class="reason r4" data-num="4">
+      <div class="reason-icon">💰</div>
+      <div class="reason-title">Zero recurring licence cost</div>
+      <div class="reason-body">Build ATF once — run it forever. <strong>No per-run charges, no seat limits, no monthly subscription.</strong> At CI/CD scale with hundreds of daily test runs, the economics are unmatched. Phase 1 build cost (~$1,300) breaks even against TestZeus Starter in under <strong>two months</strong> — and the advantage compounds every year after.</div>
+    </div>
+
+    <div class="reason r5" data-num="5">
+      <div class="reason-icon">⚡</div>
+      <div class="reason-title">CI/CD quality gate — blocks bad releases</div>
+      <div class="reason-body">ATF exposes a <strong>REST endpoint your pipeline calls before every deployment</strong>. GitHub Actions, Azure DevOps, and Jenkins query it after every push. If any multi-turn test case fails — wrong topic, missed action, dropped context — <strong>the merge is blocked</strong>. The same quality bar your code meets now applies to your agent.</div>
+    </div>
+
+    <div class="reason r6" data-num="6">
+      <div class="reason-icon">📊</div>
+      <div class="reason-title">Regression baselines — catch drift before production</div>
+      <div class="reason-body">ATF captures a <strong>semantic baseline</strong> of known-good agent responses. After any model update or configuration change, the <strong>Einstein-powered drift engine</strong> compares new responses against the baseline and flags divergence — before it reaches a live user. No other Salesforce-native tool offers this.</div>
+    </div>
+
+  </div>
+
+  <!-- ── VS TABLE ── -->
+  <!-- <div class="sec-label teal">How ATF compares</div>-->
+  <!-- <table class="vs-table">
+    <thead>
+      <tr>
+        <th></th>
+        <th class="atf">ATF</th>
+        <th class="alt">OOTB Testing Center</th>
+        <th class="alt">TestZeus</th>
+        <th class="alt">Provar / Others</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Multi-turn conversation</td>
+        <td class="atf"><span class="win">✓ N-turn, stateful</span></td>
+        <td class="alt"><span class="lose">✕ Single turn only</span></td>
+        <td class="alt"><span class="tie">~ Supported</span></td>
+        <td class="alt"><span class="lose">✕ Not designed for it</span></td>
+      </tr>
+      <tr>
+        <td>Behavioural assertions (topic / action / slot)</td>
+        <td class="atf"><span class="win">✓ 8 structured types</span></td>
+        <td class="alt"><span class="lose">✕ Text only</span></td>
+        <td class="alt"><span class="tie">~ NL only, variable</span></td>
+        <td class="alt"><span class="lose">✕ None</span></td>
+      </tr>
+      <tr>
+        <td>Data stays inside Salesforce org</td>
+        <td class="atf"><span class="win">✓ Always</span></td>
+        <td class="alt"><span class="win">✓ Native</span></td>
+        <td class="alt"><span class="lose">✕ External SaaS</span></td>
+        <td class="alt"><span class="lose">✕ External</span></td>
+      </tr>
+      <tr>
+        <td>CI/CD pipeline integration</td>
+        <td class="atf"><span class="win">✓ Phase 2</span></td>
+        <td class="alt"><span class="lose">✕ None</span></td>
+        <td class="alt"><span class="win">✓ Supported</span></td>
+        <td class="alt"><span class="tie">~ Limited</span></td>
+      </tr>
+      <tr>
+        <td>Regression baseline &amp; drift detection</td>
+        <td class="atf"><span class="win">✓ Phase 3</span></td>
+        <td class="alt"><span class="lose">✕ None</span></td>
+        <td class="alt"><span class="lose">✕ Not available</span></td>
+        <td class="alt"><span class="lose">✕ None</span></td>
+      </tr>
+      <tr>
+        <td>Monthly recurring cost</td>
+        <td class="atf"><span class="win">✓ $0</span></td>
+        <td class="alt"><span class="win">✓ Included</span></td>
+        <td class="alt"><span class="lose">✕ $700–$1,400+/mo</span></td>
+        <td class="alt"><span class="lose">✕ Licence required</span></td>
+      </tr>
+      <tr>
+        <td>Fully customisable &amp; org-owned</td>
+        <td class="atf"><span class="win">✓ You own the code</span></td>
+        <td class="alt"><span class="lose">✕ Fixed feature set</span></td>
+        <td class="alt"><span class="lose">✕ Vendor roadmap</span></td>
+        <td class="alt"><span class="lose">✕ Vendor roadmap</span></td>
+      </tr>
+    </tbody>
+  </table> -->
+
+  <!-- ── BOTTOM ROW ── -->
+  <div class="bottom-row">
+
+    <!-- ECONOMICS -->
+  <!--  <div class="econ">
+      <div class="econ-hdr">
+        <div class="sec-label amber" style="margin-bottom:0;">Cost over time — ATF vs TestZeus Growth ($1,400/mo)</div>
+      </div>
+      <div class="econ-body">
+        <div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:0;margin-bottom:6px;">
+          <div style="font-size:9px;color:#7B8DB0;font-weight:700;text-transform:uppercase;letter-spacing:.08em;padding-bottom:4px;">Period</div>
+          <div style="font-size:9px;color:#60A5FA;font-weight:700;text-transform:uppercase;letter-spacing:.08em;text-align:center;padding-bottom:4px;">ATF</div>
+          <div style="font-size:9px;color:#7B8DB0;font-weight:700;text-transform:uppercase;letter-spacing:.08em;text-align:center;padding-bottom:4px;">TestZeus</div>
+        </div>
+        <div class="econ-line">
+          <span class="econ-period">Month 1</span>
+          <span class="econ-atf">$1,300</span>
+          <span class="econ-tz">$1,400</span>
+        </div>
+        <div class="econ-line">
+          <span class="econ-period">Month 6</span>
+          <span class="econ-atf">$6,800 <span style="font-size:10px;color:#7B8DB0;">(all phases)</span></span>
+          <span class="econ-tz">$8,400</span>
+        </div>
+        <div class="econ-line">
+          <span class="econ-period">Year 1</span>
+          <span class="econ-atf">$6,800</span>
+          <span class="econ-tz">$16,800</span>
+        </div>
+        <div class="econ-line">
+          <span class="econ-period">Year 2</span>
+          <span class="econ-atf" style="color:#5EEAD4;">$6,800 ←no change</span>
+          <span class="econ-tz">$33,600</span>
+        </div>
+        <div style="margin-top:10px;padding:8px 10px;background:rgba(251,191,36,0.06);border:0.5px solid rgba(251,191,36,0.15);border-radius:6px;">
+          <span style="font-size:10px;color:#FDE68A;font-weight:600;">Break-even: Week 7.</span>
+          <span style="font-size:10px;color:#7B8DB0;"> After that, ATF saves $1,400 every single month — forever.</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- ROADMAP -->
+    <!--<div class="roadmap">
+      <div class="roadmap-hdr">
+        <div class="sec-label purple" style="margin-bottom:0;">Delivery — 3 phases, independent value at each step</div>
+      </div>
+      <div class="roadmap-body">
+        <div class="phase-row">
+          <div class="phase-dot-wrap">
+            <div class="phase-orb" style="background:#3B82F6;box-shadow:0 0 0 3px rgba(59,130,246,0.2);"></div>
+            <div class="phase-line"></div>
+          </div>
+          <div class="phase-info">
+            <div class="phase-name">Phase 1 — Foundation</div>
+            <div class="phase-items">6 custom objects · Multi-turn engine · 5 assertion types · 3 LWC components · Manual test execution</div>
+            <span class="phase-time" style="background:rgba(59,130,246,0.1);color:#93C5FD;border:0.5px solid rgba(59,130,246,0.25);">~13h · 2–3 days</span>
+          </div>
+        </div>
+        <div class="phase-row">
+          <div class="phase-dot-wrap">
+            <div class="phase-orb" style="background:#14B8A6;box-shadow:0 0 0 3px rgba(20,184,166,0.2);"></div>
+            <div class="phase-line"></div>
+          </div>
+          <div class="phase-info">
+            <div class="phase-name">Phase 2 — Automation</div>
+            <div class="phase-items">CI/CD REST gateway · Apex Scheduler · GitHub Actions / Azure DevOps · Slack alerts · Parameterized testing</div>
+            <span class="phase-time" style="background:rgba(20,184,166,0.1);color:#5EEAD4;border:0.5px solid rgba(20,184,166,0.25);">~25h · 1 sprint</span>
+          </div>
+        </div>
+        <div class="phase-row">
+          <div class="phase-dot-wrap">
+            <div class="phase-orb" style="background:#A78BFA;box-shadow:0 0 0 3px rgba(167,139,250,0.2);"></div>
+          </div>
+          <div class="phase-info">
+            <div class="phase-name">Phase 3 — Intelligence</div>
+            <div class="phase-items">Regression baselines · Einstein LLM drift detection · CRM Analytics dashboards · Cross-agent handoff testing</div>
+            <span class="phase-time" style="background:rgba(167,139,250,0.1);color:#C4B5FD;border:0.5px solid rgba(167,139,250,0.25);">~30h · 1–2 sprints</span>
+          </div>
+        </div>
+      </div>
+    </div>-->
+
+  </div>
+
+  <!-- ── CTA ── -->
+  <div class="cta-bar">
+    <div class="cta-left">
+      <div class="cta-headline">The decision is simple. <span>Build it once. Own it forever.</span></div>
+      <!-- <div class="cta-sub">Phase 1 ships in 2–3 days and immediately closes the most critical Agentforce testing gap — multi-turn conversation quality — that no off-the-shelf tool addresses today. Every release after that is protected.</div>-->
+    </div>
+    <div class="cta-pills">
+      <div class="cta-pill"><div class="cta-pill-dot" style="background:#60A5FA;"></div>Salesforce-native</div>
+      <div class="cta-pill"><div class="cta-pill-dot" style="background:#2DD4BF;"></div>Multi-turn testing</div>
+      <div class="cta-pill"><div class="cta-pill-dot" style="background:#C4B5FD;"></div>CI/CD gate</div>
+      <div class="cta-pill"><div class="cta-pill-dot" style="background:#FBBF24;"></div>$0 recurring</div>
+      <!--<div class="cta-pill"><div class="cta-pill-dot" style="background:#F87171;"></div>Live in 2–3 days</div>-->
+    </div>
+  </div>
+
+  <!-- STACK -->
+  <!--<div class="stack-row">
+    <span class="stack-label">Built on</span>
+    <span class="stack-tag">Apex + Queueable</span>
+    <span class="stack-tag">Lightning Web Components</span>
+    <span class="stack-tag">Platform Events</span>
+    <span class="stack-tag">Named Credentials</span>
+    <span class="stack-tag">Custom Objects</span>
+    <span class="stack-tag">CRM Analytics</span>
+    <span class="stack-tag">Einstein LLM API</span>
+    <span class="stack-tag">Unlocked Package</span>
+  </div>-->
+
+</div><!-- /page -->
+
+
+</body></html>
